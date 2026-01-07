@@ -1,0 +1,95 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+secrets.json
+secrets.py
+.env.production
+.env.development
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Logging
+logs/
+*.log
+log/
+
+# Output & Generated
+output/
+*.md.bak
+*.json.bak
+temp/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# Credentials & API Keys (MOST IMPORTANT)
+secrets.json
+secrets.yaml
+credentials.json
+.aws/
+.azure/
+google-credentials.json
+api_keys.txt
+passwords.txt
+config/secrets.py
+config/.env
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Package manager
+poetry.lock
+Pipfile.lock
